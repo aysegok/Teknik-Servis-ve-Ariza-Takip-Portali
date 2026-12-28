@@ -1,0 +1,9 @@
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#eef2f3;color:#14262e}
+nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding:.8rem 1rem;background:#00566a}
+nav a{color:#fff}nav form{margin:0 0 0 auto}
+main{max-width:56rem;margin:auto;padding:1rem}
+label{display:block;margin:.6rem 0}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;max-width:28rem;padding:.5rem;font:inherit;box-sizing:border-box}
+button{padding:.4rem .9rem;background:#00667a;color:#fff;border:1px solid #fff;border-radius:5px;cursor:pointer}
+.tablo{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff}
+td,th{padding:.5rem;border-bottom:1px solid #c5d2d7;text-align:left}td form{display:inline}

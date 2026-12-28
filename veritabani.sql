@@ -1,0 +1,28 @@
+CREATE DATABASE IF NOT EXISTS teknik_servis CHARACTER SET utf8mb4 COLLATE utf8mb4_turkish_ci;
+USE teknik_servis;
+CREATE TABLE kullanicilar (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  ad VARCHAR(100) NOT NULL,
+  eposta VARCHAR(150) NOT NULL UNIQUE,
+  sifre VARCHAR(255) NOT NULL,
+  rol ENUM('admin','kullanici') NOT NULL DEFAULT 'kullanici'
+);
+CREATE TABLE cihazlar (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  kullanici_id INT NOT NULL,
+  takip_kodu CHAR(11) NOT NULL UNIQUE,
+  cihaz VARCHAR(100) NOT NULL,
+  ariza TEXT NOT NULL,
+  ucret DECIMAL(8,2) NOT NULL,
+  durum VARCHAR(30) NOT NULL DEFAULT 'Kabul edildi',
+  tarih DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (kullanici_id) REFERENCES kullanicilar(id) ON DELETE CASCADE
+);
+CREATE TABLE hareketler (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  cihaz_id INT NOT NULL,
+  durum VARCHAR(30) NOT NULL,
+  aciklama VARCHAR(255) NOT NULL,
+  tarih DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (cihaz_id) REFERENCES cihazlar(id) ON DELETE CASCADE
+);
