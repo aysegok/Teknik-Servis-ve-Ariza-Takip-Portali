@@ -31,7 +31,7 @@ Bu proje Dicle Üniversitesi Ergani MYO 2026-2027 Güz Dönemi İnternet Program
 PDO prepared statements, `htmlspecialchars()`, `password_hash()`, CSRF belirteci, oturum kimliği yenileme ve sunucu tarafı doğrulama.
 
 ## Ekran görüntüleri
-![Durum sorgulama](sorgu.png)
+![Durum sorgulama](sorgu-sonuc.png)
 ![Giriş](giris.png)
 ![Cihaz kabul](kabul.png)
 ![Admin paneli](panel.png)
